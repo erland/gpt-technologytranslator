@@ -1,3 +1,5 @@
+> Historik från motor 1.6.33. Aktuell bygg- och migrationsstatus finns i [migrering 1.7.1](migration-1.7.1.md).
+
 # Distributionsverifiering – steg 4
 
 Motor: 1.6.33. Projektversion: 1.0.0 (explicit --version; utan flagga använder motorn 0.0.0-dev). Ingen release.

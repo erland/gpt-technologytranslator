@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       PYTHONDONTWRITEBYTECODE: '1'
-      ENGINE_VERSION: '1.6.33'
+      ENGINE_VERSION: '1.7.1'
       RELEASE_TAG: ${{ github.event.release.tag_name || inputs.release_tag || '' }}
       GH_TOKEN: ${{ github.token }}
     outputs:
@@ -49,7 +49,7 @@ jobs:
           curl --fail --location --retry 3 "https://github.com/erland/gpt-byggaren/releases/download/v${ENGINE_VERSION}/gpt-byggaren-engine-${ENGINE_VERSION}.zip" -o "$RUNNER_TEMP/engine.zip"
           python scripts/verify_engine.py "$RUNNER_TEMP/engine.zip" "$RUNNER_TEMP/engine"
           python "$RUNNER_TEMP/engine/scripts/selftest_distribution_engine.py" --source "$RUNNER_TEMP/engine"
-          python "$RUNNER_TEMP/engine/scripts/install_distribution_engine.py" --source "$RUNNER_TEMP/engine" --project-root .
+          python "$RUNNER_TEMP/engine/scripts/install_distribution_engine.py" --source "$RUNNER_TEMP/engine" --project-root . --require-current-targets
       - name: Resolve project version
         id: version
         shell: bash
@@ -90,7 +90,7 @@ jobs:
           cd dist
           sha256sum -c SHA256SUMS.txt
           files=(*.zip SHA256SUMS.txt DELIVERY-MANIFEST.json)
-          [[ ${#files[@]} == 8 ]]
+          [[ ${#files[@]} == 9 ]]
           existing="$(gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')"
           for file in "${files[@]}"; do
             if grep -Fxq -- "$file" <<< "$existing"; then

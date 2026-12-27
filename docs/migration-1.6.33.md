@@ -1,3 +1,5 @@
+> Historik från motor 1.6.33. Aktuell bygg- och migrationsstatus finns i [migrering 1.7.1](migration-1.7.1.md).
+
 # Projektmodell och spårbarhet
 
 En sammanhängande Skill: technology-explanation. Monolitisk canonical instruktion valdes eftersom alla arbetslägen delar ansvar och målgrupp. Båda Knowledge-filer deklareras explicit; inga scripts eller assets. Detta undviker också en konflikt i motorn 1.6.33 där skill-contract.schema.json förbjuder resource_policy medan validate_generated_delivery.py kräver fältet för modular_skills. Ingen motorkod ändras.

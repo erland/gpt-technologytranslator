@@ -23,5 +23,5 @@ python scripts/build_distributions.py --project-root . --version "$version"
 python scripts/validate_distributions.py --project-root .
 python "$engine/scripts/verify_distribution_outputs.py" --project-root . --version "$version"
 python tests/check_distribution_parity.py "$version"
-python "$engine/scripts/validate_generated_delivery.py" --project-root . --dist-dir dist --project-zip "dist/technologytranslator-project-${version}.zip"
+python "$engine/scripts/validate_generated_delivery.py" --project-root . --dist-dir dist --project-zip "dist/technologytranslator-project-${version}.zip" --require-current-targets
 (cd dist && sha256sum -c SHA256SUMS.txt)

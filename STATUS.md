@@ -1,3 +1,3 @@
 # Projektstatus
 
-Fem migrationssteg formellt avslutade; steg 6 lokalt verifierat och migrations-PR mergad. Motor 1.6.33. GitHub CI och releasebyggning 1.2.0 godkända. Positiva användarrapporterade stickprov, men fullständig funktionell acceptans återstår. MODEL-ROBUSTNESS-001 måste bedömas eller rättas före slutligt releasegodkännande. Se [acceptansstatus](docs/acceptance-1.2.0.md), [testsvit](docs/acceptance-tests.md) och [slutverifiering](docs/final-verification.md).
+Motor 1.7.1, projektversion 1.2.1. Fem migrationssteg genomförda; slutverifiering lokalt godkänd. Sex distributionspaket byggda och strukturellt verifierade. GitHub CI, funktionell acceptans och bedömning av MODEL-ROBUSTNESS-001 återstår före releasegodkännande. Se [migreringsrapport](docs/migration-1.7.1.md) och [acceptanstester](docs/acceptance-tests.md).

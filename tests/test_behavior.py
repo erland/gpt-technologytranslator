@@ -21,7 +21,7 @@ class BehaviorRegression(unittest.TestCase):
 
     def test_targets(self):
         cfg = yaml.safe_load((ROOT/'gpt-project.yaml').read_text())
-        self.assertEqual(set(cfg['build_system']['targets']), {'project','chat','plugin','claude_project','claude_skills','opencode'})
+        self.assertEqual(set(cfg['build_system']['targets']), {'project','chat','plugin','claude_project','claude_skills','claude_plugin','opencode'})
         self.assertFalse(cfg['runtime']['custom_gpt']['enabled'])
         self.assertEqual(cfg['tools']['tools'], [])
         self.assertEqual(cfg['model_robustness']['level'], 'lightweight')

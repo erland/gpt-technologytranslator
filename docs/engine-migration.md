@@ -1,3 +1,5 @@
+> Historik från motor 1.6.33. Aktuell bygg- och migrationsstatus finns i [migrering 1.7.1](migration-1.7.1.md).
+
 # Motorinstallation 1.6.33
 
 Originalmotorn från bifogad engine-ZIP (manifestversion 1.6.33) har installerats med dess oförändrade installerare. Självtest: 62 filer SHA-256-verifierade, installerare och sex provarkiv PASS. Samtliga sju installerade motorfiler matchar manifestets SHA-256. Projektets instruktion, Knowledge och starters är oförändrade. Projektversion 1.0.0 är separat från motorversion 1.6.33. Vid CI-migreringen ska motorn versionslås till release v1.6.33, aldrig latest/main.

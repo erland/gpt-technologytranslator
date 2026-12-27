@@ -1,3 +1,5 @@
+> Historik från motor 1.6.33. Aktuell bygg- och migrationsstatus finns i [migrering 1.7.1](migration-1.7.1.md).
+
 # Steg 5 – dokumentation och filhygien
 
 Fem föråldrade validatorer avvecklade: validate_claude_opencode_compatibility, validate_openai_plugin_compatibility, validate_runtime_distribution_registry, validate_gpt_builder_1_5_contract, validate_gpt_builder_1_5_migration. Deras aktiva distributionskontroller ersätts av originalmotorn, och beteendekontroller av tre regressionstester (SHA-256 från ursprunglig ZIP, åtta beteendemarkörer, målkonfiguration). Versionslåset till projekt 1.0.0 är ett historiskt migrationskrav, inte permanent regressionstest.

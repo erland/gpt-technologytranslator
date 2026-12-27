@@ -1,3 +1,5 @@
+> Historik från motor 1.6.33. Aktuell bygg- och migrationsstatus finns i [migrering 1.7.1](migration-1.7.1.md).
+
 # Slutverifiering – motor 1.6.33
 
 Originalvalidatorn för modellrobusthet returnerar `MODEL-ROBUSTNESS-001: workflow.mode must be explicit_state_machine`. Källkoden kräver tio tillstånd och saknar villkor för lightweight. Tekniköversättaren är en engångsassistent utan persistent state, och en sådan maskin införs inte. Ingen originalmotorkod har ändrats. Avvikelsen måste accepteras eller rättas i motorn innan releasegodkännande.

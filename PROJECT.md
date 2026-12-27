@@ -1,3 +1,3 @@
 # Tekniköversättaren
 
-Migrering från GPT Byggaren 1.5.0 till 1.6.33. En kanonisk instruktion, en Skill, två Knowledge-filer, inga runtimeverktyg eller persistent användartillstånd. Projektversionen styrs av VERSION och vid release av taggen. Migreringens basversion är 1.0.0. Se [plan](docs/development-plan.md) och [status](STATUS.md). Se även [slutverifiering](docs/final-verification.md).
+Migrerad från GPT Byggaren 1.6.33 till 1.7.1. En kanonisk instruktion, en skill, två Knowledge-filer, inga runtimeverktyg eller persistent användartillstånd. Sex runtime-distributioner. Projektversion 1.2.1; vid release styr taggen. Se [plan](docs/development-plan.md), [status](STATUS.md) och [migreringsrapport](docs/migration-1.7.1.md).
